@@ -1,0 +1,6 @@
+@marai_HostAddress = http://localhost:5225
+
+GET {{marai_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
